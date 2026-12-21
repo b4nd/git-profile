@@ -7,7 +7,7 @@
 	"features": {
 		"ghcr.io/devcontainers/features/common-utils:2": {},
 		"ghcr.io/audacioustux/devcontainers/taskfile:1": {},
-		"ghcr.io/guiyomh/features/golangci-lint:0.1.2": {}
+		"ghcr.io/guiyomh/features/golangci-lint:0.2.0": {}
 	},
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
